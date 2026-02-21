@@ -20,7 +20,6 @@
 `````` 
 main
  └─ feature/기능명
- └─ docs/문서명
 ``````
 ##### main 브랜치
 - 배포 가능한 상태 유지
@@ -32,23 +31,12 @@ main
 - 개발, 수정, 리팩토링, 커밋 모두 이 브랜치에서 진행
 - 작업 완료 후 main 브랜치로 풀 리퀘스트 생성
 
-##### docs 브랜치
-- 문서 작업을 위한 브랜치
-- 문서 작성, 수정, 업데이트 모두 이 브랜치에서 진행
-- 작업 완료 후 main 브랜치로 풀 리퀘스트 생성
-
 # 브랜치 네이밍 컨벤션
 ##### feature/기능명
 - 예시 : 
   - feature/auth
   - feature/community
   - feature/property-analysis
-
-##### docs/문서명
-- 예시 :
-  - docs/commit-message
-  - docs/branch-strategy
-  - docs/coding-convention
 
 # Main 브랜치 보호 설정
 ##### main 브랜치에 대한 보호 설정을 통해 코드 품질과 안정성을 유지
